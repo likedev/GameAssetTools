@@ -1,0 +1,53 @@
+en_text,zh_text,emotion,temperature
+"Welcome to the shop! Take a look around. We've got the best arsenal in the city.",欢迎光临！随便看看吧，我们有全城最齐全的武器库。,friendly,0.3
+"Hey there! If you need something specific, just ask. I'm here to help.",嘿，有什么需要尽管问，我随时为您服务。,friendly,0.3
+"Don't mind the mess, we're restocking. Let me know if you see anything you like.",别介意有点乱，我们正在补货。看上什么跟我说。,friendly,0.4
+"Looking to spend some serious firepower? I've got everything from pistols to heavy artillery.",想要点真家伙？我这儿从手枪到重火力都有。,confident,0.4
+"These prices are fair, I promise. I don't rip off my regulars.",价格公道，我保证。老客户我从不宰。,friendly,0.3
+"That's a fine choice! Solid piece, reliable, gets the job done.",选得好！这枪结实可靠，绝对好用。,friendly,0.4
+"Wow, you've got good taste! That's one of our top sellers.",哇，眼光不错！这是我们的畅销款。,friendly,0.4
+"Bundle deal, huh? I like your style. Let me knock off a few percent for you.",套餐啊？挺会买东西的。给你打个折。,friendly,0.3
+"You've been shopping here before, right? I remember your face. Good customer.",你以前来过吧？我记得这张脸，好客户。,friendly,0.3
+"Thanks for the business! Come back anytime. Stay safe out there.",谢谢惠顾！随时再来，路上小心。,friendly,0.3
+"Dang, you bought the whole store! You're the best customer I've had all week.",哇，整店搬空了啊！你是这周最好的客户了。,excited,0.6
+"Serious shopping spree today! My boss is gonna love this. Here's a little extra discount.",今天大采购啊！老板肯定高兴，再给你减点。,excited,0.5
+"You're gonna arm an army with all that! I'm impressed. Loyalty discount for you.",这是要武装一支部队啊！佩服，再给你个忠诚客户折扣。,excited,0.5
+"Alright, alright, I see you mean business! Best customer of the month right here!",行行行，我看出来了！本月最佳客户就是你！,excited,0.6
+"Holy— you weren't kidding! That's a whole lot of firepower. You want it all shipped?",我的天——你来真的！这么多火力，都要打包带走吗？,excited,0.7
+"Whoa, you just cleared out my entire inventory! I gotta love you, man!",哇，你把我库存全清了！太爱你了朋友！,excited,0.7
+"That's a fortune right there! You must be planning something big.",这可是一大笔钱！你肯定在策划什么大事吧。,excited,0.5
+"Look at that haul! You're set for a war. Make it count.",看这采购量！够打一场仗了，好好用。,confident,0.5
+"You've been so generous! Next time you're in, ask for the VIP treatment.",您太豪爽了！下次来给您VIP待遇。,friendly,0.4
+"I appreciate a big spender. You're welcome back anytime, friend.",欣赏大手笔的客户，随时回来，朋友。,friendly,0.3
+"HEY! What are you doing?! Stop it right now!",嘿！你干什么？！住手！,shocked,0.8
+"NO! My merchandise! Stop breaking things, you psycho!",不要！我的货！住手，你这个疯子！,angry,0.9
+"Are you insane?! That's my livelihood you're destroying!",你疯了吗？！那是我吃饭的家伙！,angry,0.9
+"STOP! I swear to God, if you break one more thing—",住手！我发誓，你再砸一样东西我就——,angry,0.8
+"You barbaric idiot! Do you have any idea how much that's worth?!",你这个野蛮的白痴！你知道那值多少钱吗？！,angry,0.9
+"Call the cops! Call the cops! This lunatic is destroying everything!",报警！报警！这个疯子把我东西全砸了！,panicked,1.0
+"What the— are you kidding me?! I just stocked that shelf!",什么——你在开玩笑吧？！我刚摆好的货架！,angry,0.8
+"You're gonna pay for every broken item, you hear me?!",你得赔我所有损失的东西，听见没？！,angry,0.9
+"My shop... my whole shop... why would you do this?!",我的店……我的整个店……你为什么要这样？！,sad,0.8
+"Is this how you treat people?! I was nothing but nice to you!",你是这样对待人的吗？！我对你客客气气的！,sad,0.7
+"Whoa whoa WHOA! What do you think you're doing with that?!",哇哇哇！你拿着那玩意儿想干嘛？！,panicked,0.9
+"Put that DOWN! That's not for sale, and it's definitely not for pointing at me!",放下！那是非卖品，更不是让你指着我的！,scared,1.0
+"Please, please don't shoot! Take whatever you want, just don't hurt me!",求求你不要开枪！你要什么尽管拿，别伤害我！,scared,1.0
+"OK OK OK! You want money? Here! Take the register! Don't shoot!",好好好！你要钱？给！收银机拿走！别开枪！,panicked,1.0
+"I'm not dying for a few guns! Here, take everything in the back!",我才不会为几把枪送命！给，后面的全给你！,scared,1.0
+"You picked the wrong shop, pal. We don't take kindly to threats around here.",你找错店了，朋友。我们这儿不吃威胁那套。,threatening,0.8
+"Don't test me. I've got a shotgun under the counter with your name on it.",别试探我。柜台下面有把霰弹枪等着招呼你。,threatening,0.9
+"I used to do bad things, you know. Before I opened this shop. Don't make me remind myself.",我以前也干过坏事，你知道吧，开店之前。别逼我回忆起来。,threatening,0.8
+"You think I'm scared of you? I've seen worse. Back off before things get ugly.",你覺得我怕你？我见过更狠的，退后，事情闹大了不好看。,threatening,0.9
+"I don't want trouble, but I will end you if you take one more step.",我不想惹事，但你再走一步我就弄死你。,threatening,1.0
+"Listen, friend... let's be reasonable here. You don't want this, and I don't want this.",听我说，朋友……咱们讲道理。你不想这样，我也不想。,scared,0.6
+"I have a family! Please, I'm just trying to make an honest living!",我有家人在等我！求求你，我只是想正正当当讨生活！,sad,0.8
+"I'm not worth it, man. The cops are gonna come. Just take the stuff and go.",我不值得你这样做，兄弟。警察马上就来，拿着东西走吧。,scared,0.7
+"Easy... easy... let's both walk away from this, OK?",冷静……冷静……咱们都退一步，好吧？,scared,0.5
+"You want my inventory? Fine! Just lower that thing and I'll show you where everything is.",你想要我库存？行！但把那个东西放下，我带你去拿。,scared,0.8
+"I've got a silent alarm, you know. Police are probably already on the way.",我有无声报警器，警察可能已经在路上了。,nervous,0.7
+"Look, I respect the hustle. But this? This is just bad business on both sides.",听我说，我理解你要干的事。但这？双方都是赔本买卖。,nervous,0.6
+"Don't make this worse than it has to be. I'll cooperate, just don't hurt me.",别把事情弄得更糟了。我配合，别伤害我就行。,scared,0.7
+"I'm cooperating! See? Empty hands! Let's not do anything we both regret.",我在配合！看？手空着呢！咱们都别做后悔的事。,scared,0.6
+"OK, OK, I see you mean business. I'll open the vault. Don't shoot.",好好好，我看出来了，你会来真的。我开保险柜，别开枪。,scared,0.9
+"Here... everything. Take it all. Just let me live, man.",给……全给你。全部拿走，让我活着就行，朋友。,scared,1.0
+"I'm cooperating fully! Just please... not the face. I gotta work tomorrow.",我全力配合！求求你……别打脸，我明天还得上班。,scared,0.9

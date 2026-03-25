@@ -50,7 +50,8 @@ def get_icon_by_fileinfo(file):
             return './assets/icon/' + ext + '.svg'
         if ext in png_icon_set:
             return './assets/icon/' + ext + '.png'
-        return './assets/icon/default.svg'
+        # 前端/后端都可能复用该映射；没有命中的扩展名走 default
+        return './assets/icon/folder.svg'
 
     def get_folder_icon_path():
         for app_tag in ['pycharm', 'idea']:

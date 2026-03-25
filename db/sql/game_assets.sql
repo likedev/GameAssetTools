@@ -21,6 +21,7 @@ CREATE TABLE IF NOT EXISTS public.game_assets
     license integer,
     pics text[] COLLATE pg_catalog."default",
     pics_local text[] COLLATE pg_catalog."default",
+    preview text COLLATE pg_catalog."default",
     CONSTRAINT game_assets_pkey PRIMARY KEY (id)
 )
 

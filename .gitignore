@@ -84,6 +84,15 @@ celerybeat-schedule
 # SageMath parsed files
 *.sage.py
 
+fe/node_modules/
+fe/dist/
+fe/build/
+fe/dist.zip
+fe/build.zip
+fe/dist.zip.sha1
+fe/build.zip.sha1
+fe/dist.zip.sha256
+fe/build.zip.sha256
 # Environments
 .env
 .venv

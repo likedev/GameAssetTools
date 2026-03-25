@@ -4,20 +4,56 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0ef52147-db4b-4572-afed-54ca38b49541" name="Changes" comment="Add a Python file to calculate stock profit based on the input parameters.">
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/finance/bao_download.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/finance/download_stock_data.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/finance/fix_wencai.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/finance/stock_db.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/finance/test_wencai.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/finance/tushare_download.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/finance/wencai.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/scripts/houdini/send_file_to_houdini.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/finance/cal_profit.py" beforeDir="false" afterPath="$PROJECT_DIR$/finance/cal_profit.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/finance/test.py" beforeDir="false" afterPath="$PROJECT_DIR$/finance/test.py" afterDir="false" />
+    <list default="true" id="0ef52147-db4b-4572-afed-54ca38b49541" name="Changes" comment="dddddd">
+      <change afterPath="$PROJECT_DIR$/db_context.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fe/public/assets/find.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fe/public/assets/icon/7z.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fe/public/assets/icon/abc.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fe/public/assets/icon/blend.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fe/public/assets/icon/clear.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fe/public/assets/icon/del.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fe/public/assets/icon/displaymode.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fe/public/assets/icon/edit.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fe/public/assets/icon/fbx.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fe/public/assets/icon/file_exp.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fe/public/assets/icon/folder.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fe/public/assets/icon/hip.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fe/public/assets/icon/idea.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fe/public/assets/icon/md.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fe/public/assets/icon/obj.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fe/public/assets/icon/pdf.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fe/public/assets/icon/psd.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fe/public/assets/icon/py.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fe/public/assets/icon/pycharm.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fe/public/assets/icon/search.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fe/public/assets/icon/start.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fe/public/assets/icon/txt.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fe/public/assets/icon/uproject.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fe/public/assets/icon/vscode.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fe/public/assets/icon/zip.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fe/public/assets/icon/zpr.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fe/public/assets/icon/zprg.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fe/public/assets/icon/ztl.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fe/public/assets/pic/Untitled Diagram.drawio" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fe/public/assets/pic/substance-painter.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fe/public/assets/pic/substancedesigner.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fe/public/assets/pic/unreal.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fe/public/assets/pic/windows.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scripts/migrate_pg_to_mysql.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/sqldialects.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/config.py" beforeDir="false" afterPath="$PROJECT_DIR$/config.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/db/sql/game_assets.sql" beforeDir="false" afterPath="$PROJECT_DIR$/db/sql/game_assets.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/finance/download_stock_data.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/finance/fix_wencai.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/finance/select_1.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/finance/stock_db.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/finance/test.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/finance/test_wencai.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/finance/wencai.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/table.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/util.py" beforeDir="false" afterPath="$PROJECT_DIR$/util.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -33,62 +69,81 @@
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="UPDATE_TYPE" value="REBASE" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;likedev&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/likedev/GameAssetTools.git&quot;,
+    &quot;accountId&quot;: &quot;5f752771-feb7-48bc-b79a-f1828d19f9e3&quot;
+  }
+}</component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$USER_HOME$/.conda/envs/bl_py12/Lib/site-packages/matplotlib/pyplot.py" root0="SKIP_INSPECTION" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 3
 }</component>
   <component name="ProjectId" id="2aCzMjFUkUVWucNHw3PpbOJjINJ" />
-  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Python.bao_download.executor": "Run",
-    "Python.baostack_demo1.executor": "Run",
-    "Python.cal_profit.executor": "Run",
-    "Python.dir_manager.executor": "Run",
-    "Python.download_stock_data.executor": "Run",
-    "Python.fix_wencai.executor": "Run",
-    "Python.game_assets_dao.executor": "Run",
-    "Python.image_search.executor": "Run",
-    "Python.import_crawl_gfxcamp.executor": "Run",
-    "Python.import_hairs.executor": "Run",
-    "Python.import_local_mds.executor": "Run",
-    "Python.main.executor": "Run",
-    "Python.search.executor": "Run",
-    "Python.stock_db.executor": "Run",
-    "Python.test.executor": "Run",
-    "Python.test_wencai.executor": "Run",
-    "Python.trans_img_cache.executor": "Run",
-    "Python.tushare_download.executor": "Run",
-    "Python.util.executor": "Run",
-    "Python.wencai.executor": "Run",
-    "Python.win.executor": "Run",
-    "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "main",
-    "last_opened_file_path": "F:/code/stock/stock",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "com.github.blarc.ai.commits.intellij.plugin.settings.AppSettingsConfigurable",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Python.bao_download.executor&quot;: &quot;Run&quot;,
+    &quot;Python.baostack_demo1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.cal_profit.executor&quot;: &quot;Run&quot;,
+    &quot;Python.dir_manager.executor&quot;: &quot;Run&quot;,
+    &quot;Python.download_stock_data.executor&quot;: &quot;Run&quot;,
+    &quot;Python.dump_mysql_schema_to_context.executor&quot;: &quot;Run&quot;,
+    &quot;Python.fix_wencai.executor&quot;: &quot;Run&quot;,
+    &quot;Python.game_assets_dao.executor&quot;: &quot;Run&quot;,
+    &quot;Python.image_search.executor&quot;: &quot;Run&quot;,
+    &quot;Python.import_crawl_gfxcamp.executor&quot;: &quot;Run&quot;,
+    &quot;Python.import_hairs.executor&quot;: &quot;Run&quot;,
+    &quot;Python.import_local_mds.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;Python.migrate_pg_to_mysql.executor&quot;: &quot;Run&quot;,
+    &quot;Python.run_backend.executor&quot;: &quot;Run&quot;,
+    &quot;Python.search.executor&quot;: &quot;Run&quot;,
+    &quot;Python.stock_db.executor&quot;: &quot;Run&quot;,
+    &quot;Python.test.executor&quot;: &quot;Run&quot;,
+    &quot;Python.test_wencai.executor&quot;: &quot;Run&quot;,
+    &quot;Python.trans_img_cache.executor&quot;: &quot;Run&quot;,
+    &quot;Python.tushare_download.executor&quot;: &quot;Run&quot;,
+    &quot;Python.util.executor&quot;: &quot;Run&quot;,
+    &quot;Python.wencai.executor&quot;: &quot;Run&quot;,
+    &quot;Python.win.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/code/py/GameAssetsTools/fe/public&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;configurable.group.build&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   },
-  "keyToStringList": {
-    "DatabaseDriversLRU": [
-      "postgresql"
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;postgresql&quot;
     ],
-    "com.intellij.ide.scratch.LRUPopupBuilder$1/SQL Dialect": [
-      "PostgreSQL"
+    &quot;com.intellij.ide.scratch.LRUPopupBuilder$1/SQL Dialect&quot;: [
+      &quot;PostgreSQL&quot;
     ]
   }
-}]]></component>
-  <component name="RunManager" selected="Python.wencai">
+}</component>
+  <component name="RunManager" selected="Python.main">
     <configuration name="download_stock_data" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="GameAssetsTools" />
       <option name="ENV_FILES" value="" />
@@ -112,7 +167,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="fix_wencai" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="dump_mysql_schema_to_context" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="GameAssetsTools" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -121,12 +176,11 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/finance" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/scripts" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/finance/fix_wencai.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/scripts/dump_mysql_schema_to_context.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -158,6 +212,50 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
+    <configuration name="migrate_pg_to_mysql" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="GameAssetsTools" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/scripts" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/scripts/migrate_pg_to_mysql.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="run_backend" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="GameAssetsTools" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/run_backend.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
     <configuration name="stock_db" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="GameAssetsTools" />
       <option name="ENV_FILES" value="" />
@@ -181,58 +279,12 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="test_wencai" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="GameAssetsTools" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/finance" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/finance/test_wencai.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
-    <configuration name="wencai" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="GameAssetsTools" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/finance" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/finance/wencai.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Python.wencai" />
+        <item itemvalue="Python.run_backend" />
+        <item itemvalue="Python.dump_mysql_schema_to_context" />
+        <item itemvalue="Python.migrate_pg_to_mysql" />
         <item itemvalue="Python.download_stock_data" />
-        <item itemvalue="Python.test_wencai" />
-        <item itemvalue="Python.fix_wencai" />
         <item itemvalue="Python.stock_db" />
       </list>
     </recent_temporary>
@@ -240,8 +292,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-1d06a55b98c1-0b3e54e931b4-JavaScript-PY-241.17011.127" />
-        <option value="bundled-python-sdk-48aec45f0201-7e9c3bbb6e34-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-241.17011.127" />
+        <option value="bundled-python-sdk-b3ae9b5d7125-f0eec537fc84-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.23892.439" />
       </set>
     </attachedChunks>
   </component>
@@ -275,7 +326,11 @@
       <workItem from="1748077678179" duration="3069000" />
       <workItem from="1751784712042" duration="4109000" />
       <workItem from="1751793451811" duration="21282000" />
-      <workItem from="1753798076661" duration="34866000" />
+      <workItem from="1753798076661" duration="45508000" />
+      <workItem from="1754382827849" duration="46000" />
+      <workItem from="1754395648790" duration="650000" />
+      <workItem from="1755704021697" duration="18576000" />
+      <workItem from="1756975217858" duration="99000" />
     </task>
     <task id="LOCAL-00001" summary="add">
       <option name="closed" value="true" />
@@ -333,7 +388,23 @@
       <option name="project" value="LOCAL" />
       <updated>1723393607197</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="Add a Python file to calculate stock profit based on the input parameters.">
+      <option name="closed" value="true" />
+      <created>1753971350105</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1753971350105</updated>
+    </task>
+    <task id="LOCAL-00009" summary="dddddd">
+      <option name="closed" value="true" />
+      <created>1765541033578</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1765541033578</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -359,7 +430,8 @@
     <MESSAGE value="add md assets" />
     <MESSAGE value="✨ Add finance calculation script&#10;&#10; Add a script to calculate financial data for investment analysis. This script&#10;   computes various metrics such as stock value, loss percentage, total&#10;   investment, and more based on input parameters. The results are displayed in&#10;   a tabular format and saved as an HTML file.&#10;&#10;   The script includes a function to calculate the financial data for a given&#10;   stock price, reduction percentage, additional investment, and doubling factor.&#10;   It iterates through 7 periods, updating the stock price and investment&#10;   accordingly. The calculated metrics are then added to a DataFrame and&#10;   displayed in a tabular format using the tabulate library. The results are&#10;   also saved as an HTML file for further analysis." />
     <MESSAGE value="Add a Python file to calculate stock profit based on the input parameters." />
-    <option name="LAST_COMMIT_MESSAGE" value="Add a Python file to calculate stock profit based on the input parameters." />
+    <MESSAGE value="dddddd" />
+    <option name="LAST_COMMIT_MESSAGE" value="dddddd" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/GameAssetsTools$import_crawl_gfxcamp.coverage" NAME="import_crawl_gfxcamp Coverage Results" MODIFIED="1703908083896" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/scripts" />
@@ -368,7 +440,7 @@
     <SUITE FILE_PATH="coverage/GameAssetsTools$search.coverage" NAME="search Coverage Results" MODIFIED="1703917903925" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/GameAssetsTools$dir_manager.coverage" NAME="dir_manager Coverage Results" MODIFIED="1718990838325" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/widgets" />
     <SUITE FILE_PATH="coverage/GameAssetsTools$test_wencai.coverage" NAME="test_wencai Coverage Results" MODIFIED="1753945206455" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/finance" />
-    <SUITE FILE_PATH="coverage/GameAssetsTools$wencai.coverage" NAME="wencai Coverage Results" MODIFIED="1753960167722" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/finance" />
+    <SUITE FILE_PATH="coverage/GameAssetsTools$wencai.coverage" NAME="wencai Coverage Results" MODIFIED="1754365801610" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/finance" />
     <SUITE FILE_PATH="coverage/GameAssetsTools$fix_wencai.coverage" NAME="fix_wencai Coverage Results" MODIFIED="1753939097821" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/finance" />
     <SUITE FILE_PATH="coverage/GameAssetsTools$main.coverage" NAME="main Coverage Results" MODIFIED="1734169536813" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/GameAssetsTools$tushare_download.coverage" NAME="tushare_download Coverage Results" MODIFIED="1751799104460" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/finance" />
@@ -376,7 +448,7 @@
     <SUITE FILE_PATH="coverage/GameAssetsTools$cal_profit.coverage" NAME="cal_profit Coverage Results" MODIFIED="1751811291364" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/finance" />
     <SUITE FILE_PATH="coverage/GameAssetsTools$trans_img_cache.coverage" NAME="trans_img_cache Coverage Results" MODIFIED="1703908309887" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/scripts" />
     <SUITE FILE_PATH="coverage/GameAssetsTools$baostack_demo1.coverage" NAME="baostack_demo1 Coverage Results" MODIFIED="1723371100689" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/finance" />
-    <SUITE FILE_PATH="coverage/GameAssetsTools$download_stock_data.coverage" NAME="download_stock_data Coverage Results" MODIFIED="1753960140356" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/finance" />
+    <SUITE FILE_PATH="coverage/GameAssetsTools$download_stock_data.coverage" NAME="download_stock_data Coverage Results" MODIFIED="1754366230529" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/finance" />
     <SUITE FILE_PATH="coverage/GameAssetsTools$util.coverage" NAME="util Coverage Results" MODIFIED="1719022249297" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/GameAssetsTools$import_hairs.coverage" NAME="import_hairs Coverage Results" MODIFIED="1719729137081" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/scripts" />
     <SUITE FILE_PATH="coverage/GameAssetsTools$test.coverage" NAME="test Coverage Results" MODIFIED="1751808177704" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/finance" />

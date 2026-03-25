@@ -1,0 +1,1457 @@
+{
+  "Metadata": {
+    "Source": "GameAssetsTools",
+    "TaskName": "GunStoreBoss",
+    "TaskID": 3,
+    "CSVPath": "F:\\Audio\\weapon_shop_sample.csv",
+    "BaseDir": "F:/audio\\GunStoreBoss",
+    "SpeakerPrompt": "F:\\Audio\\AARefs\\ENG_US_M_ChristianR.mp3",
+    "GeneratedAt": "2026-03-24T08:30:35.796106",
+    "Language": "en",
+    "TotalVoiceLines": 59,
+    "GameAssetsToolsVersion": "1.0.0"
+  },
+  "DisplayName": "Gunstoreboss BarkSet",
+  "Description": "Auto-generated BarkSet for GunStoreBoss from GameAssetsTools",
+  "DefaultCooldown": 2.0,
+  "BarkEntries": [
+    {
+      "BarkID": "EN_0001",
+      "VoiceLines": [
+        "en\\row_0001.wav"
+      ],
+      "SubtitleTexts": [
+        "Hey! Welcome in!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Friendly",
+        "Npc.Emotion.Excited"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0002",
+      "VoiceLines": [
+        "en\\row_0002.wav"
+      ],
+      "SubtitleTexts": [
+        "Looking for something?"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Friendly"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0003",
+      "VoiceLines": [
+        "en\\row_0003.wav"
+      ],
+      "SubtitleTexts": [
+        "Take your time, browse around."
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Friendly"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0004",
+      "VoiceLines": [
+        "en\\row_0004.wav"
+      ],
+      "SubtitleTexts": [
+        "Ooh, nice pick! That's a classic."
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Friendly",
+        "Npc.Emotion.Excited"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0005",
+      "VoiceLines": [
+        "en\\row_0005.wav"
+      ],
+      "SubtitleTexts": [
+        "That one's popular, good taste!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Friendly",
+        "Npc.Emotion.Excited"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0006",
+      "VoiceLines": [
+        "en\\row_0006.wav"
+      ],
+      "SubtitleTexts": [
+        "Need any help over there?"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Friendly"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0007",
+      "VoiceLines": [
+        "en\\row_0007.wav"
+      ],
+      "SubtitleTexts": [
+        "Hey! Find anything you like?"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Friendly"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0008",
+      "VoiceLines": [
+        "en\\row_0008.wav"
+      ],
+      "SubtitleTexts": [
+        "Come on in! Let me show you around."
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Friendly",
+        "Npc.Emotion.Excited"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0009",
+      "VoiceLines": [
+        "en\\row_0009.wav"
+      ],
+      "SubtitleTexts": [
+        "Best deals in town, I swear!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Confident"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0010",
+      "VoiceLines": [
+        "en\\row_0010.wav"
+      ],
+      "SubtitleTexts": [
+        "These babies don't come cheap, but worth every penny."
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Confident"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0011",
+      "VoiceLines": [
+        "en\\row_0011.wav"
+      ],
+      "SubtitleTexts": [
+        "I know my stuff. Trust me."
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Confident"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0012",
+      "VoiceLines": [
+        "en\\row_0012.wav"
+      ],
+      "SubtitleTexts": [
+        "Guaranteed quality. No junk here."
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Confident"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0013",
+      "VoiceLines": [
+        "en\\row_0013.wav"
+      ],
+      "SubtitleTexts": [
+        "Best arsenal in the whole region."
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Confident"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0014",
+      "VoiceLines": [
+        "en\\row_0014.wav"
+      ],
+      "SubtitleTexts": [
+        "You won't find better anywhere else."
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Confident"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0015",
+      "VoiceLines": [
+        "en\\row_0015.wav"
+      ],
+      "SubtitleTexts": [
+        "Hmm, let me think... Oh! I got just the thing!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Friendly",
+        "Npc.Emotion.Excited"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0016",
+      "VoiceLines": [
+        "en\\row_0016.wav"
+      ],
+      "SubtitleTexts": [
+        "Wait, wait! You gotta check this out!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Excited"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0017",
+      "VoiceLines": [
+        "en\\row_0017.wav"
+      ],
+      "SubtitleTexts": [
+        "No way! That's the hot item right now!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Excited"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0018",
+      "VoiceLines": [
+        "en\\row_0018.wav"
+      ],
+      "SubtitleTexts": [
+        "Oh man, you're gonna love this!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Excited"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0019",
+      "VoiceLines": [
+        "en\\row_0019.wav"
+      ],
+      "SubtitleTexts": [
+        "Wow, look at you going shopping spree!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Excited"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0020",
+      "VoiceLines": [
+        "en\\row_0020.wav"
+      ],
+      "SubtitleTexts": [
+        "Alright alright alright! Big spender!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Excited"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0021",
+      "VoiceLines": [
+        "en\\row_0021.wav"
+      ],
+      "SubtitleTexts": [
+        "Holy cow! You're clearing me out!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Excited"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0022",
+      "VoiceLines": [
+        "en\\row_0022.wav"
+      ],
+      "SubtitleTexts": [
+        "That's... a lot. Like, a LOT."
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Excited"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0023",
+      "VoiceLines": [
+        "en\\row_0023.wav"
+      ],
+      "SubtitleTexts": [
+        "You're spoiling me today!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Excited"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0024",
+      "VoiceLines": [
+        "en\\row_0024.wav"
+      ],
+      "SubtitleTexts": [
+        "Bundle deal! You smart cookie!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Friendly",
+        "Npc.Emotion.Excited"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0025",
+      "VoiceLines": [
+        "en\\row_0025.wav"
+      ],
+      "SubtitleTexts": [
+        "I like you! Discount time!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Friendly",
+        "Npc.Emotion.Excited"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0026",
+      "VoiceLines": [
+        "en\\row_0026.wav"
+      ],
+      "SubtitleTexts": [
+        "Thanks buddy! Come back anytime!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Friendly"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0027",
+      "VoiceLines": [
+        "en\\row_0027.wav"
+      ],
+      "SubtitleTexts": [
+        "Take care out there!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Friendly"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0028",
+      "VoiceLines": [
+        "en\\row_0028.wav"
+      ],
+      "SubtitleTexts": [
+        "You the best! See ya!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Friendly",
+        "Npc.Emotion.Excited"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0029",
+      "VoiceLines": [
+        "en\\row_0029.wav"
+      ],
+      "SubtitleTexts": [
+        "Stay safe, alright?"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Friendly"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0030",
+      "VoiceLines": [
+        "en\\row_0030.wav"
+      ],
+      "SubtitleTexts": [
+        "WHAT THE— Stop! STOP!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Shocked",
+        "Npc.Emotion.Angry"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0031",
+      "VoiceLines": [
+        "en\\row_0031.wav"
+      ],
+      "SubtitleTexts": [
+        "NO! Not my stuff!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Angry"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0032",
+      "VoiceLines": [
+        "en\\row_0032.wav"
+      ],
+      "SubtitleTexts": [
+        "Are you KIDDING me?!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Angry",
+        "Npc.Emotion.Shocked"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0033",
+      "VoiceLines": [
+        "en\\row_0033.wav"
+      ],
+      "SubtitleTexts": [
+        "That's it?! You're DEAD!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Angry"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0034",
+      "VoiceLines": [
+        "en\\row_0034.wav"
+      ],
+      "SubtitleTexts": [
+        "You barbaric MORON!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Angry"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0035",
+      "VoiceLines": [
+        "en\\row_0035.wav"
+      ],
+      "SubtitleTexts": [
+        "Call the cops! Cops!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Panicked"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0036",
+      "VoiceLines": [
+        "en\\row_0036.wav"
+      ],
+      "SubtitleTexts": [
+        "My whole shop... WHY?!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Sad",
+        "Npc.Emotion.Angry"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0037",
+      "VoiceLines": [
+        "en\\row_0037.wav"
+      ],
+      "SubtitleTexts": [
+        "I was NICE to you!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Sad",
+        "Npc.Emotion.Angry"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0038",
+      "VoiceLines": [
+        "en\\row_0038.wav"
+      ],
+      "SubtitleTexts": [
+        "You animal! That was EXPENSIVE!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Angry"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0039",
+      "VoiceLines": [
+        "en\\row_0039.wav"
+      ],
+      "SubtitleTexts": [
+        "HOW DARE YOU?!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Angry"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0040",
+      "VoiceLines": [
+        "en\\row_0040.wav"
+      ],
+      "SubtitleTexts": [
+        "No no no NO!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Panicked"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0041",
+      "VoiceLines": [
+        "en\\row_0041.wav"
+      ],
+      "SubtitleTexts": [
+        "What are you DOING?!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Angry",
+        "Npc.Emotion.Shocked"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0042",
+      "VoiceLines": [
+        "en\\row_0042.wav"
+      ],
+      "SubtitleTexts": [
+        "Put that down! NOW!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Angry"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0043",
+      "VoiceLines": [
+        "en\\row_0043.wav"
+      ],
+      "SubtitleTexts": [
+        "You picked the wrong shop!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Threatening"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0044",
+      "VoiceLines": [
+        "en\\row_0044.wav"
+      ],
+      "SubtitleTexts": [
+        "Don't make me use this."
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Threatening"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0045",
+      "VoiceLines": [
+        "en\\row_0045.wav"
+      ],
+      "SubtitleTexts": [
+        "I've done worse. Trust me."
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Threatening"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0046",
+      "VoiceLines": [
+        "en\\row_0046.wav"
+      ],
+      "SubtitleTexts": [
+        "Back off. Last warning."
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Threatening"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0047",
+      "VoiceLines": [
+        "en\\row_0047.wav"
+      ],
+      "SubtitleTexts": [
+        "One more step and you're done."
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Threatening"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0048",
+      "VoiceLines": [
+        "en\\row_0048.wav"
+      ],
+      "SubtitleTexts": [
+        "I've got backup coming."
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Threatening",
+        "Npc.Emotion.Nervous"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0049",
+      "VoiceLines": [
+        "en\\row_0049.wav"
+      ],
+      "SubtitleTexts": [
+        "Easy... let's talk..."
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Scared",
+        "Npc.Emotion.Nervous"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0050",
+      "VoiceLines": [
+        "en\\row_0050.wav"
+      ],
+      "SubtitleTexts": [
+        "Please... I have kids..."
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Sad",
+        "Npc.Emotion.Scared"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0051",
+      "VoiceLines": [
+        "en\\row_0051.wav"
+      ],
+      "SubtitleTexts": [
+        "Cops are coming. Just leave."
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Scared",
+        "Npc.Emotion.Nervous"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0052",
+      "VoiceLines": [
+        "en\\row_0052.wav"
+      ],
+      "SubtitleTexts": [
+        "Don't shoot! Take it all!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Scared",
+        "Npc.Emotion.Panicked"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0053",
+      "VoiceLines": [
+        "en\\row_0053.wav"
+      ],
+      "SubtitleTexts": [
+        "OK OK! Here's the cash!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Scared",
+        "Npc.Emotion.Panicked"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0054",
+      "VoiceLines": [
+        "en\\row_0054.wav"
+      ],
+      "SubtitleTexts": [
+        "I'm cooperating! See?!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Scared",
+        "Npc.Emotion.Nervous"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0055",
+      "VoiceLines": [
+        "en\\row_0055.wav"
+      ],
+      "SubtitleTexts": [
+        "Empty hands! Look!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Scared"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0056",
+      "VoiceLines": [
+        "en\\row_0056.wav"
+      ],
+      "SubtitleTexts": [
+        "Fine! Take the vault!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Scared"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0057",
+      "VoiceLines": [
+        "en\\row_0057.wav"
+      ],
+      "SubtitleTexts": [
+        "Please... not the face..."
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Scared"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0058",
+      "VoiceLines": [
+        "en\\row_0058.wav"
+      ],
+      "SubtitleTexts": [
+        "Just let me live... please..."
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Scared",
+        "Npc.Emotion.Sad"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    },
+    {
+      "BarkID": "EN_0059",
+      "VoiceLines": [
+        "en\\row_0059.wav"
+      ],
+      "SubtitleTexts": [
+        "Anything you want! Just don't hurt me!"
+      ],
+      "RequiredTags": [],
+      "OptionalTags": [
+        "Npc.Emotion.Scared",
+        "Npc.Emotion.Panicked"
+      ],
+      "Weight": 1.0,
+      "Probability": 0.8,
+      "Cooldown": 3.0,
+      "VolumeMultiplier": 1.0,
+      "PitchMultiplier": 1.0,
+      "MinDistance": 0.0,
+      "MaxDistance": 10000.0,
+      "bCanPlayWhileMoving": true,
+      "CustomBodyAnimation": "",
+      "CustomFaceAnimation": "",
+      "ChainBarks": []
+    }
+  ]
+}

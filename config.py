@@ -20,3 +20,12 @@ LOCAL_APP = {
         "match_keywords": ["blender", "code"]
     }
 }
+
+
+MYSQL_CONN = {
+    "dbname": "game_data",
+    "user": "root",
+    "password": "root",
+    "host": "localhost",
+    "port": 3306
+}

@@ -1,0 +1,287 @@
+{
+  "version": "1.0.0",
+  "generated_at": "2026-03-24T08:30:35.800598",
+  "source_task": "GunStoreBoss",
+  "emotion_tags": {
+    "friendly": {
+      "ue_gameplay_tag": "Npc.Emotion.Friendly",
+      "description": "友好、热情、乐于助人",
+      "statistics": {
+        "count": 15,
+        "avg_temperature": 0.85,
+        "min_temperature": 0.85,
+        "max_temperature": 0.85
+      },
+      "animation_hints": {
+        "body_pose": "upright",
+        "gesture": "open_hands",
+        "facial": "smile",
+        "intensity": "medium"
+      },
+      "sample_texts": {
+        "en": [
+          "Hey! Welcome in!",
+          "Looking for something?",
+          "Take your time, browse around."
+        ],
+        "zh": [
+          "嘿！欢迎欢迎！",
+          "在找什么呀？",
+          "慢慢看，不着急。"
+        ]
+      }
+    },
+    "excited": {
+      "ue_gameplay_tag": "Npc.Emotion.Excited",
+      "description": "兴奋、激动、热情高涨",
+      "statistics": {
+        "count": 16,
+        "avg_temperature": 0.85,
+        "min_temperature": 0.85,
+        "max_temperature": 0.85
+      },
+      "animation_hints": {
+        "body_pose": "energetic",
+        "gesture": "pointing",
+        "facial": "big_smile",
+        "intensity": "high"
+      },
+      "sample_texts": {
+        "en": [
+          "Hey! Welcome in!",
+          "Ooh, nice pick! That's a classic.",
+          "That one's popular, good taste!"
+        ],
+        "zh": [
+          "嘿！欢迎欢迎！",
+          "哦，选得好！这可是经典款。",
+          "那款卖得可好了，眼光不错！"
+        ]
+      }
+    },
+    "confident": {
+      "ue_gameplay_tag": "Npc.Emotion.Confident",
+      "description": "自信、确定、有把握",
+      "statistics": {
+        "count": 6,
+        "avg_temperature": 0.85,
+        "min_temperature": 0.85,
+        "max_temperature": 0.85
+      },
+      "animation_hints": {
+        "body_pose": "powerful",
+        "gesture": "hands_on_hips",
+        "facial": "stern",
+        "intensity": "high"
+      },
+      "sample_texts": {
+        "en": [
+          "Best deals in town, I swear!",
+          "These babies don't come cheap, but worth every penny.",
+          "I know my stuff. Trust me."
+        ],
+        "zh": [
+          "全城最低价，我保证！",
+          "好东西不便宜，但绝对值！",
+          "我懂行，信我。"
+        ]
+      }
+    },
+    "shocked": {
+      "ue_gameplay_tag": "Npc.Emotion.Shocked",
+      "description": "震惊、惊讶、难以置信",
+      "statistics": {
+        "count": 3,
+        "avg_temperature": 0.9,
+        "min_temperature": 0.9,
+        "max_temperature": 0.9
+      },
+      "animation_hints": {
+        "body_pose": "stiff",
+        "gesture": "hands_up",
+        "facial": "wide_eyes",
+        "intensity": "high"
+      },
+      "sample_texts": {
+        "en": [
+          "WHAT THE— Stop! STOP!",
+          "Are you KIDDING me?!",
+          "What are you DOING?!"
+        ],
+        "zh": [
+          "什么——住手！住手！",
+          "你开玩笑吧？！",
+          "你干什么！"
+        ]
+      }
+    },
+    "angry": {
+      "ue_gameplay_tag": "Npc.Emotion.Angry",
+      "description": "愤怒、生气、恼火",
+      "statistics": {
+        "count": 11,
+        "avg_temperature": 0.9,
+        "min_temperature": 0.9,
+        "max_temperature": 0.9
+      },
+      "animation_hints": {
+        "body_pose": "aggressive",
+        "gesture": "fist_pump",
+        "facial": "frown",
+        "intensity": "very_high"
+      },
+      "sample_texts": {
+        "en": [
+          "WHAT THE— Stop! STOP!",
+          "NO! Not my stuff!",
+          "Are you KIDDING me?!"
+        ],
+        "zh": [
+          "什么——住手！住手！",
+          "不要！我的货啊！",
+          "你开玩笑吧？！"
+        ]
+      }
+    },
+    "panicked": {
+      "ue_gameplay_tag": "Npc.Emotion.Panicked",
+      "description": "惊慌、恐慌、手足无措",
+      "statistics": {
+        "count": 5,
+        "avg_temperature": 0.9,
+        "min_temperature": 0.9,
+        "max_temperature": 0.9
+      },
+      "animation_hints": {
+        "body_pose": "erratic",
+        "gesture": "frantic",
+        "facial": "worried",
+        "intensity": "very_high"
+      },
+      "sample_texts": {
+        "en": [
+          "Call the cops! Cops!",
+          "No no no NO!",
+          "Don't shoot! Take it all!"
+        ],
+        "zh": [
+          "报警！报警！",
+          "不要不要不要！",
+          "别开枪！都给你！"
+        ]
+      }
+    },
+    "sad": {
+      "ue_gameplay_tag": "Npc.Emotion.Sad",
+      "description": "悲伤、难过、沮丧",
+      "statistics": {
+        "count": 4,
+        "avg_temperature": 0.9,
+        "min_temperature": 0.9,
+        "max_temperature": 0.9
+      },
+      "animation_hints": {
+        "body_pose": "slumped",
+        "gesture": "wringing_hands",
+        "facial": "frown",
+        "intensity": "medium"
+      },
+      "sample_texts": {
+        "en": [
+          "My whole shop... WHY?!",
+          "I was NICE to you!",
+          "Please... I have kids..."
+        ],
+        "zh": [
+          "我的店……为什么啊？！",
+          "我对你那么好！",
+          "求求你……我有孩子……"
+        ]
+      }
+    },
+    "threatening": {
+      "ue_gameplay_tag": "Npc.Emotion.Threatening",
+      "description": "威胁、恐吓、有敌意",
+      "statistics": {
+        "count": 6,
+        "avg_temperature": 0.9,
+        "min_temperature": 0.9,
+        "max_temperature": 0.9
+      },
+      "animation_hints": {
+        "body_pose": "intimidating",
+        "gesture": "pointing_accusatory",
+        "facial": "stern",
+        "intensity": "high"
+      },
+      "sample_texts": {
+        "en": [
+          "You picked the wrong shop!",
+          "Don't make me use this.",
+          "I've done worse. Trust me."
+        ],
+        "zh": [
+          "你找错店了！",
+          "别逼我动家伙。",
+          "我以前干过更狠的，信我。"
+        ]
+      }
+    },
+    "nervous": {
+      "ue_gameplay_tag": "Npc.Emotion.Nervous",
+      "description": "紧张、不安、焦虑",
+      "statistics": {
+        "count": 4,
+        "avg_temperature": 0.9,
+        "min_temperature": 0.9,
+        "max_temperature": 0.9
+      },
+      "animation_hints": {
+        "body_pose": "fidgety",
+        "gesture": "rubbing_hands",
+        "facial": "worried",
+        "intensity": "medium"
+      },
+      "sample_texts": {
+        "en": [
+          "I've got backup coming.",
+          "Easy... let's talk...",
+          "Cops are coming. Just leave."
+        ],
+        "zh": [
+          "我的人马上到。",
+          "冷静……咱们谈谈……",
+          "警察来了，走吧。"
+        ]
+      }
+    },
+    "scared": {
+      "ue_gameplay_tag": "Npc.Emotion.Scared",
+      "description": "害怕、恐惧、担心",
+      "statistics": {
+        "count": 11,
+        "avg_temperature": 0.9,
+        "min_temperature": 0.9,
+        "max_temperature": 0.9
+      },
+      "animation_hints": {
+        "body_pose": "cowering",
+        "gesture": "protecting_face",
+        "facial": "wide_eyes",
+        "intensity": "high"
+      },
+      "sample_texts": {
+        "en": [
+          "Easy... let's talk...",
+          "Please... I have kids...",
+          "Cops are coming. Just leave."
+        ],
+        "zh": [
+          "冷静……咱们谈谈……",
+          "求求你……我有孩子……",
+          "警察来了，走吧。"
+        ]
+      }
+    }
+  }
+}
