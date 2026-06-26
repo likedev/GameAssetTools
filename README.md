@@ -32,6 +32,22 @@ cd fe && npm run dev
 
 ---
 
+## 一键启动与开机自启
+
+双击项目根目录下的 `start_game_assets_tools.cmd`，即可在后台启动 FastAPI 后端和 Vite 前端，并打开前端页面。
+
+启动器会检查 `8000` 和 `5173` 端口，避免重复启动；运行日志写入 `logs/`。
+
+为当前 Windows 用户安装开机自启快捷方式：
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\install_startup.ps1
+```
+
+开机自启会静默拉起前后端，不会自动打开浏览器。
+
+---
+
 ## TTS 语音生成模块
 
 用于使用 IndexTTS2 为游戏 NPC 生成配音。

@@ -2,7 +2,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from backend.config_backend import settings
-from backend.routers import assets, file_manager, local_file, tts
+from backend.routers import assets, file_manager, local_file, tts, video_preprocess
 
 
 def create_app() -> FastAPI:
@@ -21,6 +21,7 @@ def create_app() -> FastAPI:
     app.include_router(file_manager.router, prefix="/api")
     app.include_router(local_file.router, prefix="/api")
     app.include_router(tts.router, prefix="/api")
+    app.include_router(video_preprocess.router, prefix="/api")
 
     @app.get("/health")
     def health():
