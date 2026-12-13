@@ -169,3 +169,7 @@ ALTER TABLE tts_tasks ADD COLUMN spk_prompt TEXT AFTER base_dir;
 ```
 
 ---
+
+## 许可证
+
+本项目原创代码采用 [MIT 许可证](LICENSE)。第三方图标、商标及其他第三方内容遵循各自的使用条款。
